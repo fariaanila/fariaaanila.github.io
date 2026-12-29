@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Faria Tasnim | Portfolio</title>
+<style>
+:root{--g:#1f4e46;--a:#c4703d;--bg:#faf8f4;--t:#26302e}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:"Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--t);line-height:1.65}
+.wrap{max-width:960px;margin:auto;padding:0 20px}
+nav{position:sticky;top:0;background:var(--g);z-index:9}
+nav .wrap{display:flex;flex-wrap:wrap;gap:6px 20px;padding-top:14px;padding-bottom:14px;justify-content:center}
+nav a{color:#fff;text-decoration:none;font-size:.95rem}
+nav a:hover{color:#f4c7a8}
+header .wrap{display:flex;gap:48px;align-items:center;padding-top:64px;padding-bottom:64px}
+.photo{width:260px;aspect-ratio:4/5;object-fit:cover;border-radius:20px;background:#dce8e4;box-shadow:14px 14px 0 var(--a);flex:none}
+h1{font-size:clamp(2.2rem,6vw,3.4rem);color:var(--g);line-height:1.15}
+.role{color:var(--a);font-weight:600;margin:8px 0 18px}
+.btn{display:inline-block;margin:20px 10px 0 0;padding:10px 22px;border-radius:30px;background:var(--g);color:#fff;text-decoration:none;border:2px solid var(--g)}
+.btn.alt{background:none;color:var(--g)}
+section{padding:52px 0}
+section:nth-of-type(odd){background:#fff}
+h2{color:var(--g);font-size:1.8rem;margin-bottom:26px}
+h2:after{content:"";display:block;width:56px;height:4px;background:var(--a);margin-top:6px}
+.card{background:var(--bg);border-left:4px solid var(--g);border-radius:10px;padding:20px 22px;margin-bottom:18px;box-shadow:0 2px 10px #0000000d}
+section:nth-of-type(even) .card{background:#fff}
+.when{font-size:.85rem;color:var(--a);font-weight:700}
+.org{font-weight:600;margin-bottom:8px}
+ul{padding-left:20px}
+.tags{display:flex;flex-wrap:wrap;gap:12px}
+.tags span{background:var(--g);color:#fff;padding:10px 18px;border-radius:30px}
+a{color:var(--g);overflow-wrap:anywhere}
+footer{background:var(--g);color:#fff;text-align:center;padding:24px}
+@media(max-width:700px){header .wrap{flex-direction:column;text-align:center;gap:36px;padding-top:40px}.photo{width:220px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a href="#about">About</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+<header><div class="wrap">
+<img class="photo" src="Faria.jpeg" alt="Faria">
+<div>
+<h1>Faria Tasnim</h1>
+<p class="role">Education Graduate · Data Enumerator · Intern Teacher</p>
+<p>Exploring education through classroom practice and field research.</p>
+<a class="btn" href="#contact">Contact Me</a><a class="btn alt" href="#experience">My Experience</a>
+</div>
+</div></header>
+<main>
+<section id="about"><div class="wrap"><h2>About Me</h2><p>Motivated and dedicated education graduate with practical experience in data enumeration and teaching internship roles. Possesses hands-on knowledge of data collection tools, field survey implementation, accurate data recording, and basic data handling. Also experienced in assisting with lesson planning, classroom activities, and student support. Demonstrates strong communication skills, attention to detail, and the ability to work effectively with diverse groups in both educational and field-based environments.</p></div></section>
+<section id="experience"><div class="wrap"><h2>Professional Experience</h2><article class="card"><span class="when">November 2025 – December 2025</span><h3>Data Enumerator</h3><p class="org">UNICEF Supported Study (Directorate of Primary Education – CPD Programme) · Nov 2025<br>Socchar Torture WatchDog Bangladesh · Dec 2025</p><ul><li>Collected qualitative and quantitative data through structured interviews and survey instruments</li><li>Ensured accuracy, consistency, and integrity of collected data through careful documentation and verification</li><li>Collaborated with field supervisors to maintain quality assurance standards and adhere to project timelines</li><li>Followed established research protocols and ethical guidelines throughout the data collection process</li></ul></article><article class="card"><span class="when">November 2024 – February 2025</span><h3>Intern Teacher</h3><p class="org">University Laboratory School and College</p><ul><li>Assisted in classroom teaching, lesson planning, and student assessment under supervision.</li><li>Supported student engagement, classroom management, and basic academic activities.</li></ul></article></div></section>
+<section id="education"><div class="wrap"><h2>Education</h2><article class="card"><span class="when">Ongoing</span><h3>Master of Education (M.Ed.)</h3><p class="org">IER, University of Dhaka</p></article><article class="card"><span class="when">2022 – 2025</span><h3>Bachelor of Education</h3><p class="org">IER, University of Dhaka</p><p>CGPA: <b>3.72</b></p></article><article class="card"><span class="when">2020</span><h3>HSC (Science)</h3><p class="org">Shaheed Bir Uttam Lt. Anwar Girls' College</p><p>GPA: <b>5.00</b></p></article><article class="card"><span class="when">2018</span><h3>SSC (Science)</h3><p class="org">Mirzapur Pilot Girls' High School</p><p>GPA: <b>5.00</b></p></article></div></section>
+<section id="skills"><div class="wrap"><h2>Skills &amp; Languages</h2><div class="tags"><span>Data Collection &amp; Documentation</span><span>Communication &amp; Interpersonal Skills</span><span>Classroom Assistance &amp; Student Engagement</span><span>Analytical &amp; Observation Skills</span><span>Teamwork &amp; Time Management</span></div><p style="margin-top:26px"><b>Bangla:</b> Native &nbsp;·&nbsp; <b>English:</b> Proficient</p></div></section>
+<section id="contact"><div class="wrap"><h2>Contact</h2><p><b>Email:</b> <a href="mailto:fariaanila@gmail.com">fariaanila@gmail.com</a><br><b>Phone:</b> <a href="tel:+8801615603819">01615603819</a><br><b>Address:</b> Bangamata Sheikh Fazilatunnesa Mujib Hall, University of Dhaka</p></div></section>
+</main>
+<footer>© <span id="y">2026</span> Faria Tasnim</footer>
+<script>document.getElementById("y").textContent=new Date().getFullYear()</script>
+</body>
+</html>
